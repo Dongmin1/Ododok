@@ -4,24 +4,17 @@
     "sc-domain:ododok.kr"
   ],
   "range": {
-    "startDate": "2026-09-10",
-    "endDate": "2026-12-08"
+    "startDate": "2026-09-11",
+    "endDate": "2026-12-09"
   },
-  "updatedAt": "2026-12-10T09:21:40.943093+00:00",
+  "updatedAt": "2026-12-11T10:50:31.721753+00:00",
   "totals": {
     "clicks": 5,
-    "impressions": 91,
-    "ctr": 0.0549,
+    "impressions": 90,
+    "ctr": 0.0556,
     "position": 6.97
   },
   "daily": [
-    {
-      "date": "2026-09-10",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 7.0
-    },
     {
       "date": "2026-09-11",
       "clicks": 0,
@@ -637,6 +630,20 @@
       "impressions": 2,
       "ctr": 0.0,
       "position": 3.5
+    },
+    {
+      "date": "2026-12-08",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
+      "date": "2026-12-09",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": 0
     }
   ],
   "topQueries": [
@@ -659,8 +666,8 @@
     {
       "key": "https://ododok.kr/",
       "clicks": 5,
-      "impressions": 77,
-      "ctr": 0.0649,
+      "impressions": 76,
+      "ctr": 0.0658,
       "position": 7.13
     },
     {
