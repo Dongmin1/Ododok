@@ -4,24 +4,17 @@
     "sc-domain:ododok.kr"
   ],
   "range": {
-    "startDate": "2026-09-15",
-    "endDate": "2026-12-13"
+    "startDate": "2026-09-16",
+    "endDate": "2026-12-14"
   },
-  "updatedAt": "2026-12-15T15:20:28.284694+00:00",
+  "updatedAt": "2026-12-16T09:28:18.286257+00:00",
   "totals": {
     "clicks": 6,
-    "impressions": 94,
-    "ctr": 0.0638,
-    "position": 6.31
+    "impressions": 96,
+    "ctr": 0.0625,
+    "position": 6.14
   },
   "daily": [
-    {
-      "date": "2026-09-15",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 6.5
-    },
     {
       "date": "2026-09-16",
       "clicks": 0,
@@ -644,31 +637,38 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 3.0
+    },
+    {
+      "date": "2026-12-14",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0.0,
+      "position": 2.25
     }
   ],
   "topQueries": [
+    {
+      "key": "오도독",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": 0.25,
+      "position": 2.5
+    },
     {
       "key": "ododok",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0.0,
       "position": 6.0
-    },
-    {
-      "key": "오도독",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 0.5,
-      "position": 2.5
     }
   ],
   "topPages": [
     {
       "key": "https://ododok.kr/",
       "clicks": 6,
-      "impressions": 80,
-      "ctr": 0.075,
-      "position": 6.35
+      "impressions": 82,
+      "ctr": 0.0732,
+      "position": 6.15
     },
     {
       "key": "https://ododok.kr/faq.html",
@@ -678,18 +678,18 @@
       "position": 7.31
     },
     {
+      "key": "https://ododok.kr/blog/index.html",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0.0,
+      "position": 12.0
+    },
+    {
       "key": "https://ododok.kr/project001.html",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0.0,
       "position": 9.86
-    },
-    {
-      "key": "https://ododok.kr/blog/index.html",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0.0,
-      "position": 12.83
     },
     {
       "key": "https://ododok.kr/blog/post-001-book.html",
