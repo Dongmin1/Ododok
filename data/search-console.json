@@ -4,24 +4,17 @@
     "sc-domain:ododok.kr"
   ],
   "range": {
-    "startDate": "2026-09-18",
-    "endDate": "2026-12-16"
+    "startDate": "2026-09-19",
+    "endDate": "2026-12-17"
   },
-  "updatedAt": "2026-12-18T00:22:01.607200+00:00",
+  "updatedAt": "2026-12-19T00:14:45.572651+00:00",
   "totals": {
     "clicks": 6,
-    "impressions": 97,
-    "ctr": 0.0619,
-    "position": 6.4
+    "impressions": 100,
+    "ctr": 0.06,
+    "position": 7.18
   },
   "daily": [
-    {
-      "date": "2026-09-18",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 1.0
-    },
     {
       "date": "2026-09-19",
       "clicks": 0,
@@ -644,31 +637,38 @@
       "impressions": 2,
       "ctr": 0.0,
       "position": 4.5
+    },
+    {
+      "date": "2026-12-17",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0.0,
+      "position": 24.5
     }
   ],
   "topQueries": [
     {
       "key": "오도독",
       "clicks": 1,
-      "impressions": 9,
-      "ctr": 0.1111,
-      "position": 3.44
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 3.5
     },
     {
       "key": "ododok",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 6.0
+      "position": 5.25
     }
   ],
   "topPages": [
     {
       "key": "https://ododok.kr/",
       "clicks": 6,
-      "impressions": 83,
-      "ctr": 0.0723,
-      "position": 6.46
+      "impressions": 87,
+      "ctr": 0.069,
+      "position": 7.29
     },
     {
       "key": "https://ododok.kr/faq.html",
@@ -701,9 +701,9 @@
     {
       "key": "https://dongmin1.github.io/Ododok/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 5.0
+      "position": 9.0
     },
     {
       "key": "http://ododok.kr/",
