@@ -4,24 +4,17 @@
     "sc-domain:ododok.kr"
   ],
   "range": {
-    "startDate": "2026-09-26",
-    "endDate": "2026-12-24"
+    "startDate": "2026-09-27",
+    "endDate": "2026-12-25"
   },
-  "updatedAt": "2026-12-26T01:00:58.158604+00:00",
+  "updatedAt": "2026-12-27T00:30:59.660837+00:00",
   "totals": {
     "clicks": 6,
-    "impressions": 109,
-    "ctr": 0.055,
-    "position": 7.08
+    "impressions": 110,
+    "ctr": 0.0545,
+    "position": 7.03
   },
   "daily": [
-    {
-      "date": "2026-09-26",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": 0
-    },
     {
       "date": "2026-09-27",
       "clicks": 0,
@@ -644,6 +637,13 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 7.0
+    },
+    {
+      "date": "2026-12-25",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 1.0
     }
   ],
   "topQueries": [
@@ -657,18 +657,18 @@
     {
       "key": "ododok",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0.0,
-      "position": 4.6
+      "position": 4.0
     }
   ],
   "topPages": [
     {
       "key": "https://ododok.kr/",
       "clicks": 6,
-      "impressions": 95,
-      "ctr": 0.0632,
-      "position": 7.18
+      "impressions": 96,
+      "ctr": 0.0625,
+      "position": 7.11
     },
     {
       "key": "https://ododok.kr/faq.html",
