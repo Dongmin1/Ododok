@@ -4,24 +4,17 @@
     "sc-domain:ododok.kr"
   ],
   "range": {
-    "startDate": "2026-10-02",
-    "endDate": "2026-12-30"
+    "startDate": "2026-10-03",
+    "endDate": "2026-12-31"
   },
-  "updatedAt": "2027-01-01T01:50:34.718587+00:00",
+  "updatedAt": "2027-01-02T01:53:44.177728+00:00",
   "totals": {
     "clicks": 4,
     "impressions": 116,
     "ctr": 0.0345,
-    "position": 7.0
+    "position": 7.05
   },
   "daily": [
-    {
-      "date": "2026-10-02",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 1.0
-    },
     {
       "date": "2026-10-03",
       "clicks": 0,
@@ -644,6 +637,13 @@
       "impressions": 3,
       "ctr": 0.0,
       "position": 8.0
+    },
+    {
+      "date": "2026-12-31",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 7.0
     }
   ],
   "topQueries": [
@@ -666,9 +666,9 @@
     {
       "key": "https://ododok.kr/",
       "clicks": 4,
-      "impressions": 99,
-      "ctr": 0.0404,
-      "position": 7.1
+      "impressions": 98,
+      "ctr": 0.0408,
+      "position": 7.16
     },
     {
       "key": "https://ododok.kr/faq.html",
@@ -678,18 +678,18 @@
       "position": 7.33
     },
     {
+      "key": "https://ododok.kr/project001.html",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0.0,
+      "position": 9.5
+    },
+    {
       "key": "https://ododok.kr/blog/index.html",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0.0,
       "position": 12.0
-    },
-    {
-      "key": "https://ododok.kr/project001.html",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0.0,
-      "position": 9.86
     },
     {
       "key": "https://ododok.kr/blog/post-001-book.html",
